@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Front-end de Controle de Despesas | Luis Felipe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400..700;1,400..700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <nav class="nav-container">
+        <a href="../index.html#home" class="logo">LF</a>
+        <ul class="nav-links">
+          <li><a href="../index.html#sobre">Sobre</a></li>
+          <li><a href="../index.html#tecnologias">Tecnologias</a></li>
+          <li><a href="../index.html#projetos">Projetos</a></li>
+          <li><a href="../index.html#formacao">Formação</a></li>
+          <li><a href="../index.html#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="back-bar">
+      <div class="container">
+        <a href="../index.html#projetos" class="back-link"
+          >← Voltar ao portfólio</a
+        >
+      </div>
+    </div>
+
+    <section class="project-hero">
+      <div class="container">
+        <span class="eyebrow">Front-end · React</span>
+        <h1>Front-end de Controle de Despesas</h1>
+        <p class="project-subtitle">
+          Interface em React que consome a API de despesas que fiz em Node.js.
+          Login com token JWT persistido, rotas protegidas e CRUD completo com
+          filtros, ordenação e paginação.
+        </p>
+        <div class="project-tags">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Vite</span>
+          <span class="tech-pill">Axios</span>
+          <span class="tech-pill">React Router</span>
+          <span class="tech-pill">Bootstrap 5</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-showcase">
+      <div class="container">
+        <img
+          src="../assets/img/despesas-front.jpg"
+          alt="Print da tela de controle de despesas"
+        />
+        <!-- print da tela rodando aqui -->
+      </div>
+    </section>
+
+    <section class="project-body">
+      <div class="container project-body-grid">
+        <div>
+          <h2>Sobre o projeto</h2>
+          <p>
+            Construí essa interface com Vite pra consumir a API de despesas. O
+            login guarda o token JWT no localStorage, e o React Router
+            redireciona pro login automaticamente se você não tiver autenticado.
+            Estilizei tudo com Bootstrap 5.
+          </p>
+
+          <h2>O que eu fiz</h2>
+          <ul class="feature-list">
+            <li>Autenticação com JWT persistido em localStorage</li>
+            <li>Rotas protegidas com React Router</li>
+            <li>CRUD completo de despesas (criar, editar, excluir, listar)</li>
+            <li>Filtros, ordenação e paginação de resultados</li>
+            <li>Consumo da API via Axios</li>
+            <li>Interface responsiva com Bootstrap 5</li>
+          </ul>
+        </div>
+
+        <aside class="project-sidebar">
+          <div class="sidebar-item">
+            <span class="sidebar-label">Stack</span>
+            <span class="sidebar-value"
+              >React, Vite, Axios, React Router, Bootstrap 5</span
+            >
+          </div>
+          <div class="sidebar-item">
+            <span class="sidebar-label">Tipo</span>
+            <span class="sidebar-value">Front-end (SPA)</span>
+          </div>
+          <div class="sidebar-item">
+            <span class="sidebar-label">Repositório</span>
+            <span class="sidebar-value">
+              <a
+                href="https://github.com/luisoliveira7/frontEndFinal"
+                target="_blank"
+                >GitHub →</a
+              >
+            </span>
+          </div>
+          <div class="sidebar-item">
+            <span class="sidebar-label">Status</span>
+            <span class="sidebar-value">Concluído</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; 2026 Luis Felipe. Feito com HTML, CSS e café.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema de Controle de Despesas | Luis Felipe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400..700;1,400..700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <nav class="nav-container">
+        <a href="../index.html#home" class="logo">LF</a>
+        <ul class="nav-links">
+          <li><a href="../index.html#sobre">Sobre</a></li>
+          <li><a href="../index.html#tecnologias">Tecnologias</a></li>
+          <li><a href="../index.html#projetos">Projetos</a></li>
+          <li><a href="../index.html#formacao">Formação</a></li>
+          <li><a href="../index.html#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="back-bar">
+      <div class="container">
+        <a href="../index.html#projetos" class="back-link"
+          >← Voltar ao portfólio</a
+        >
+      </div>
+    </div>
+
+    <section class="project-hero">
+      <div class="container">
+        <span class="eyebrow">Back-end · API REST</span>
+        <h1>Sistema de Controle de Despesas</h1>
+        <p class="project-subtitle">
+          API REST completa pra controle de despesas, construída em Node.js com
+          Express. Comecei num único arquivo e fui evoluindo pra uma arquitetura
+          MVC completa, com autenticação JWT e nível 3 de maturidade REST
+          (HATEOAS).
+        </p>
+        <div class="project-tags">
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MySQL</span>
+          <span class="tech-pill">Sequelize</span>
+          <span class="tech-pill">JWT</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-body">
+      <div class="container project-body-grid">
+        <div>
+          <h2>Sobre o projeto</h2>
+          <p>
+            Uso Sequelize como ORM pra conversar com o banco MySQL, com
+            migrations e seeders que deixam o setup do banco reproduzível em
+            qualquer máquina. As senhas são criptografadas com bcrypt e a
+            autenticação é feita via token JWT em rotas protegidas.
+          </p>
+
+          <h2>O que eu fiz</h2>
+          <ul class="feature-list">
+            <li>Autenticação com JWT e senhas criptografadas com bcrypt</li>
+            <li>Arquitetura MVC organizada em controllers, models e rotas</li>
+            <li>Migrations e seeders com Sequelize</li>
+            <li>Filtros de busca via query params</li>
+            <li>
+              Nível 3 de REST (HATEOAS) com links de navegação nas respostas
+            </li>
+            <li>Coleção do Postman documentando todos os endpoints</li>
+          </ul>
+        </div>
+
+        <aside class="project-sidebar">
+          <div class="sidebar-item">
+            <span class="sidebar-label">Stack</span>
+            <span class="sidebar-value"
+              >Node.js, Express, MySQL, Sequelize, JWT</span
+            >
+          </div>
+          <div class="sidebar-item">
+            <span class="sidebar-label">Tipo</span>
+            <span class="sidebar-value">API REST (back-end)</span>
+          </div>
+          <div class="sidebar-item">
+            <span class="sidebar-label">Repositório</span>
+            <span class="sidebar-value">
+              <a
+                href="https://github.com/luisoliveira7/Atividade-2-"
+                target="_blank"
+                >GitHub →</a
+              >
+            </span>
+          </div>
+          <div class="sidebar-item">
+            <span class="sidebar-label">Status</span>
+            <span class="sidebar-value">Concluído</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; 2026 Luis Felipe. Feito com HTML, CSS e café.</p>
+    </footer>
+  </body>
+</html>
